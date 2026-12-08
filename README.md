@@ -32,3 +32,4 @@ Se utilizan:
 - `Bowuigi/Skills@bow-feature-plan` para armar planes para implementar funcionalidades
 - `mattpocock/skills@grill-me` y `mattpocock/skills@grilling` como fase de interrogatorio para armar planes
 - `mattpocock/skills@writing-for-agents` y `aminblg/simpleenglish` para armar skills, planes y documentación para agentes nueva
+- `dubzzz/fast-check@javascript-testing-expert` para mejorar la calidad de las pruebas
