@@ -117,7 +117,12 @@
       "plugins": ["typescript", "unicorn", "oxc", "vitest", "promise"],
       "rules": {
         "vitest/require-test-timeout": "allow",
-        "vitest/no-importing-vitest-globals": "allow"
+        "vitest/no-importing-vitest-globals": "allow",
+        "vitest/prefer-expect-assertions": "allow",
+        "vitest/prefer-lowercase-title": [
+          "error",
+          { "allowedPrefixes": ["GET", "POST", "PUT", "HEAD", "DELETE"] }
+        ]
       }
     }
   ]

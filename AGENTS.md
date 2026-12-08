@@ -17,3 +17,5 @@ Run from the repository root.
 If data manipulation is required, the clearest way is usually using methods of the appropiate class (`Array`, `Iterator`, etc), as well as `for..of` (preferred over `forEach`). Avoid numeric for loops (`for (let i = ...; i < ...; i++) {...}`) as much as possible.
 
 Commits must be in `<project>: <short description>` format. `<project>` is any of the NPM workspaces provided, or the special value "all" for edits affecting every project (e.g. setup, global CI, monorepo-wide docs). The short description includes the kind of change performed. If the given project has been intentionally left broken (as in, can't start at all or similar, not just red-phase test failures), put `[BROKEN]` at the start of the short description.
+
+Testing conventions that win over the `javascript-testing-expert` skill: Arrange-Act-Assert comments must not be present, but visual separation must be there. `*.test.ts` is preferred over `*.spec.ts`.
